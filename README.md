@@ -6,7 +6,7 @@ I'm Nick Prokesch, a senior engineer in Austin, TX. Previously: Rooster Teeth, H
 
 ## Selected work
 
-**[Claude Code plugins](https://github.com/prokizzle/claude-code-plugins)** are skills, hooks and MCP servers for coding agents. [`bash-guard`](https://github.com/prokizzle/claude-code-plugins/blob/HEAD/plugins/premium-core/hooks/bash-guard.sh) blocks known commands that exit 0 with a wrong answer. `babysit-prs` keeps open pull requests ready to merge, and its rules forbid dismissing a human reviewer's change request.
+**[Agent skills](https://github.com/prokizzle/claude-code-plugins)** for pull requests, structured reasoning and work planning, for Claude Code, Codex and other agents. [`babysit-prs`](https://github.com/prokizzle/claude-code-plugins/blob/HEAD/plugins/agent-workflows/skills/babysit-prs/SKILL.md) keeps open pull requests ready to merge, and its rules forbid dismissing a human reviewer's change request. [`bash-guard`](https://github.com/prokizzle/claude-code-plugins/blob/HEAD/plugins/agent-workflows/hooks/bash-guard.sh) blocks known commands that exit 0 with a wrong answer.
 
 **[YNAB MCP server](https://github.com/prokizzle/ynab-mcp-server/blob/HEAD/FORK.md)** lets an AI assistant work with a YNAB budget. It's my fork of [calebl/ynab-mcp-server](https://github.com/calebl/ynab-mcp-server), adding a remote endpoint, an OAuth 2.1 server and more tools. On that endpoint, writes are off by default, and a name that [only partly matches](https://github.com/prokizzle/ynab-mcp-server/blob/HEAD/src/fork/policy.ts) is refused, because an agent moving money shouldn't guess.
 
